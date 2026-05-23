@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reward Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- ヘッダー -->
+    <header class="header">
+      <h1>My Reward Todo</h1>
+    </header>
+
+    <!-- タブ -->
+    <div class="tabs">
+      <button class="tab active" data-tab="todo">
+        ToDo
+      </button>
+
+      <button class="tab" data-tab="reward">
+        ご褒美
+      </button>
+    </div>
+
+    <!-- ToDo画面 -->
+    <section id="todo" class="content active">
+
+      <!-- 日付スライダー -->
+      <div class="date-slider">
+
+        <button id="prevDate" class="date-btn">
+          ←
+        </button>
+
+        <div id="currentDate" class="current-date"></div>
+
+        <button id="nextDate" class="date-btn">
+          →
+        </button>
+
+      </div>
+
+      <!-- タイトル -->
+      <div class="section-header">
+
+        <div>
+          <h2>今日のタスク</h2>
+        </div>
+
+        <button class="add-btn" id="openTodoModal">
+          ＋
+        </button>
+
+      </div>
+
+      <!-- タスク一覧 -->
+      <div id="todoList" class="card-list"></div>
+
+    </section>
+
+    <!-- ご褒美画面 -->
+    <section id="reward" class="content">
+
+      <div class="section-header">
+
+        <h2>ご褒美</h2>
+
+        <button class="add-btn" id="openRewardModal">
+          ＋
+        </button>
+
+      </div>
+
+      <div id="rewardList" class="card-list"></div>
+
+    </section>
+
+  </div>
+
+  <!-- ToDoモーダル -->
+  <div class="modal" id="todoModal">
+
+    <div class="modal-content">
+
+      <h3>タスク登録</h3>
+
+      <input
+        type="text"
+        id="todoTitle"
+        placeholder="タスク内容"
+      >
+
+      <button id="saveTodo">
+        保存
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- ご褒美モーダル -->
+  <div class="modal" id="rewardModal">
+
+    <div class="modal-content">
+
+      <h3>ご褒美登録</h3>
+
+      <input
+        type="text"
+        id="rewardGoal"
+        placeholder="目標"
+      >
+
+      <input
+        type="text"
+        id="rewardText"
+        placeholder="ご褒美"
+      >
+
+      <input
+        type="file"
+        id="rewardImage"
+        accept="image/*"
+      >
+
+      <button id="saveReward">
+        保存
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

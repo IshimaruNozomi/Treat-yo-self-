@@ -1,0 +1,265 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #fffef8;
+  color: #222;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 700px;
+  margin: auto;
+  padding-bottom: 100px;
+}
+
+/* ヘッダー */
+
+.header {
+  background: #73ddd5;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.header h1 {
+  font-size: 24px;
+}
+
+/* タブ */
+
+.tabs {
+  display: flex;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.tab {
+  flex: 1;
+  padding: 16px;
+  border: none;
+  background: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tab.active {
+  background: #ffe36e;
+  font-weight: bold;
+}
+
+/* コンテンツ */
+
+.content {
+  display: none;
+  padding: 20px;
+}
+
+.content.active {
+  display: block;
+}
+
+/* 日付スライダー */
+
+.date-slider {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-radius: 18px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.current-date {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.date-btn {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #73ddd5;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* セクション */
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.add-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: #73ddd5;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* カード */
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.task-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-title {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+/* 状態ボタン */
+
+.status-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.status-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.complete {
+  background: #73ddd5;
+}
+
+.incomplete {
+  background: #ffd7d7;
+}
+
+/* 編集削除 */
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-btn,
+.delete-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #ffe36e;
+}
+
+.delete-btn {
+  background: #ff9f9f;
+}
+
+/* モーダル */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 22px;
+}
+
+.modal-content h3 {
+  margin-bottom: 18px;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  margin-bottom: 14px;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #73ddd5;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ご褒美 */
+
+.reward-image {
+  width: 100%;
+  border-radius: 16px;
+  margin-top: 14px;
+}
+
+/* スマホ */
+
+@media (max-width: 600px) {
+
+  .content {
+    padding: 14px;
+  }
+
+  .current-date {
+    font-size: 16px;
+  }
+
+  .task-title {
+    font-size: 15px;
+  }
+
+}
